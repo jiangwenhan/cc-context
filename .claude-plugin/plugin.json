@@ -1,0 +1,38 @@
+{
+  "name": "cc-context",
+  "version": "0.2.0",
+  "author": { "name": "jiangwenhan" },
+  "license": "Apache-2.0",
+  "description": "上下文面板：统计、Token 组成、耗时、当前上下文、趋势、上下文浏览器、事件、文件、命令、编队与跨会话洞察（复刻自 dsh-context）",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "autoOpen": {
+      "type": "string",
+      "title": "自动打开面板",
+      "description": "off：输入 /ctx 时才打开；desktop：Claude Desktop 会话启动时自动打开",
+      "options": ["off", "desktop"],
+      "default": "off"
+    },
+    "breakdown": {
+      "type": "string",
+      "title": "当前上下文的统计方式",
+      "description": "summary：本地估算，不发请求；full：和 /context 一样按工具与记忆文件请求计数（会发 token 计数请求）",
+      "options": ["summary", "full"],
+      "default": "summary"
+    },
+    "trendDefault": {
+      "type": "string",
+      "title": "趋势图默认粒度",
+      "description": "step：每次模型请求一根柱；turn：每轮一根柱",
+      "options": ["step", "turn"],
+      "default": "step"
+    },
+    "insights": {
+      "type": "string",
+      "title": "跨会话洞察",
+      "description": "on：每轮结束时记录本会话摘要，供「洞察」页使用；off：不记录",
+      "options": ["on", "off"],
+      "default": "on"
+    }
+  }
+}

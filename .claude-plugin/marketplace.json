@@ -1,0 +1,16 @@
+{
+  "name": "cc-context",
+  "owner": {
+    "name": "jiangwenhan"
+  },
+  "plugins": [
+    {
+      "name": "cc-context",
+      "source": "./",
+      "description": "在 Claude Code 中查看当前上下文、累计用量与变化趋势。"
+    }
+  ],
+  "metadata": {
+    "description": "Claude Code 上下文用量与趋势面板"
+  }
+}
